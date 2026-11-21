@@ -1,0 +1,1 @@
+Grupo de Biopsia Líquida e Intercepción del Cáncer · [GENyO](https://www.genyo.es/) · ¿Has visto un error o tienes una duda? Abre un [issue](https://github.com/liquid-biopsy-group/bioinfo-guides/issues) o escribe a biopsialiquida@genyo.es
