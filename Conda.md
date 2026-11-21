@@ -1,3 +1,7 @@
+<img src="https://go-skill-icons.vercel.app/api/icons?i=anaconda" alt="Anaconda" width="48">
+
+# Conda: gestionar herramientas y entornos
+
 Cada proyecto usa su propio entorno conda, descrito en un `environment.yml` dentro del repositorio. Así cualquier persona del grupo puede instalar exactamente las mismas herramientas y versiones.
 
 ## 1. Instalación (una sola vez)
