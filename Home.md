@@ -16,7 +16,7 @@ Guías prácticas del grupo de **Biopsia Líquida e Intercepción del Cáncer** 
 
 ## Cómo usar estas guías
 
-- **Empieza por **[[Git]]**.
+- Empieza por **[[Git]]**.
 - Sigue con **[[Conda]]:** **[[Snakemake]]** se instala y se ejecuta con entornos conda.
 - Los comandos están pensados para macOS y Linux.
 - Los ejemplos usan datos y rutas genéricas. **Nunca pongas datos de pacientes ni rutas reales en un repositorio.**
